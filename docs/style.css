@@ -1,0 +1,10 @@
+:root{color-scheme:dark;--ink:#e7f6dd;--muted:#b2c6b2;--green:#a9ec98;--back:#101a15;--panel:#17251d;--line:#415b47;--warning:#ffd798}
+*{box-sizing:border-box}body{margin:0;background:var(--back);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+header,main{width:min(100% - 2rem,54rem);margin-inline:auto}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}
+.brand,.eyebrow{font:700 .91rem/1.4 ui-monospace,monospace;letter-spacing:.09em;color:var(--green)}a{color:var(--green);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}
+.intro{margin:clamp(2rem,6vw,4.5rem) 0 2rem}h1{font-size:clamp(2.55rem,7vw,5rem);line-height:1;letter-spacing:-.055em;margin:.25em 0}.lede{max-width:36rem;color:var(--muted);font-size:1.15rem}
+.panel{padding:clamp(.85rem,3vw,1.45rem);background:var(--panel);border:1px solid var(--line);border-radius:1rem}
+#drop{text-align:center;padding:1.5rem .8rem;border:2px dashed #6d9471;border-radius:.75rem;background:#142018}#drop.over{background:#274530;border-color:var(--green)}#drop label{font-weight:750;font-size:1.2rem}#drop p,details p{color:var(--muted)}input{font:inherit;max-width:100%}
+button,::file-selector-button{font:inherit;font-weight:700;padding:.6rem .85rem;min-height:2.75rem;cursor:pointer;border-radius:.45rem;border:1px solid #72a873;color:#092009;background:var(--green)}button:hover,::file-selector-button:hover{background:#c4f6b8}:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}.actions button{background:transparent;color:var(--green);border-color:#6d9471}.actions button:hover{background:#294533}
+#result:not(:empty){margin-top:1rem;padding:1rem;border-left:4px solid var(--green);background:#111c15;overflow-wrap:anywhere}#result.warning{border-color:var(--warning)}#result h2{font-size:1.15rem;margin:0}#result p{margin:.4rem 0}#result ul{padding-left:1.2rem}details,footer{margin-top:1.25rem}summary{cursor:pointer;font-weight:700}footer{color:var(--muted);padding-bottom:2rem}

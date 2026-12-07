@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Check whether a Minecraft Java backup ZIP contains your worlds before moving PCs. Runs entirely on your device.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>WorldZip Check | Minecraft backup checker</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><div class="brand">■ &nbsp; WORLDZIP CHECK</div><a href="https://github.com/andreatweaks/worldzip-check">View on GitHub</a></header>
+<main>
+<section class="intro">
+<p class="eyebrow">MINECRAFT JAVA · BACKUP TOOL</p>
+<h1>Are your worlds<br> actually in the ZIP?</h1>
+<p class="lede">Check a backup before you wipe a drive or move to another launcher. Your file stays on this device.</p>
+</section>
+<section class="panel" aria-label="Check a backup">
+<div id="drop">
+<label for="zip">Drop a Minecraft backup here</label>
+<p>World backups, Prism instances, CurseForge exports and Modrinth packs</p>
+<input id="zip" type="file" accept=".zip,.mrpack,application/zip">
+</div>
+<div class="actions">
+<button type="button" id="missing">Try a pack with no worlds</button>
+<button type="button" id="included">Try a backup with a world</button>
+</div>
+<div id="result" aria-live="polite" aria-atomic="true"></div>
+</section>
+<details><summary>What does this check?</summary><p>It looks for world folders with a nonempty <code>level.dat</code> and counts their direct region files. It doesn’t extract or upload anything. It does not verify ZIP payload checksums, missing chunks, or whether Minecraft can load a world. Keep your original until you’ve opened a copy in Minecraft.</p></details>
+<footer>Found something unexpected? <a href="https://github.com/andreatweaks/worldzip-check/issues">Report a problem</a> without sharing your save files. If it helped, you can <a href="https://github.com/andreatweaks/worldzip-check">star it on GitHub</a>.</footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
