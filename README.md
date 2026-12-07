@@ -1,5 +1,7 @@
 # WorldZip Check
 
+**[Try WorldZip Check in your browser](https://worldzip-check.harmoniouspineapple6.chatgpt.site/)**. No install and no ZIP upload.
+
 Know whether a Minecraft Java backup ZIP actually contains your worlds **before** wiping a drive or migrating a launcher. WorldZip Check works offline, needs only Python 3.9 or later, and never extracts a file or modifies a save.
 
 ```sh
